@@ -1,0 +1,11 @@
+{
+  "name": "com.catallergyy.ai-assistant",
+  "version": "1.0.0",
+  "displayName": "AI Assistant (Script + Meshy)",
+  "description": "Unity Editor tool: generate C# scripts via AI and generate 3D models via Meshy, then attach scripts automatically.",
+  "unity": "2020.3",
+  "keywords": ["ai", "editor", "generator", "meshy", "unity"],
+  "author": {
+    "name": "catallergyy"
+  }
+}
